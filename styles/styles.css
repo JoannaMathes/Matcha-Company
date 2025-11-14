@@ -1,0 +1,191 @@
+/* Global Styles */
+html, body, a {
+    overflow-x: hidden;
+    color: #475515;
+    font-size: 16px;
+}
+h1, h2, .header-title {
+    font-family: 'DynaPuff';
+} 
+h3, p, li{
+    font-family: 'Nunito Sans';
+}
+h1, h2 { 
+    z-index: 9;
+    font-size: 4rem;
+    font-weight: bold;
+}
+h3 {
+    font-size: 1.5rem;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Header Styles */
+header {
+    width: 100%;
+    position: fixed;
+    display: flex;
+    background-color: #f3f4ec;
+    justify-content: space-between;
+    height: 3.2rem;
+    align-items: center;
+    z-index: 10;
+    border-bottom: 4px dotted #90ab2d;
+}
+.header-logo {
+    width: 2rem;
+}
+.header-title {
+    font-size: 1.3rem;
+}
+.branding {
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+}
+ul > li {
+    display: inline-block;
+    padding-right: 0.8rem;
+    margin: auto 0;
+}
+a {
+    text-decoration: none;
+}
+
+/* Banner Section Styles */
+.banner-section {
+    height: 25rem;
+    background-image: url('../images/MatchaPowder.jpg');
+    background-size: cover;
+    position: relative;
+    top: 3.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#banner-logo {
+    width: 100px;
+}
+.jumbotron {
+    width: 38%;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 9;
+}
+#banner-logo {
+    margin-top: -50px;
+}
+
+@media only screen and (max-width: 700px) {
+    .jumbotron {
+        width: 70%;
+    }
+}
+
+/* Mission Section Styles */
+.mission-section {
+    background-color: #ffd4d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    max-height: 150vh;
+}
+.bubble-tea {
+    width: 35%;
+}
+.mission-statement {
+    line-height: 1.5;
+    width: 45%;
+    flex-grow: 4;
+    padding: 35px;
+}
+.mission-section h3 {
+    padding-top: 30px;
+}
+@media only screen and (max-width: 850px) {
+    .mission-section {
+        display: block;
+        overflow: scroll;
+    }
+    .bubble-tea {
+        margin-bottom: -50px;
+        margin-top: 20px;
+    }
+    .mission-statement{
+        text-align: center;
+        margin: 20px auto 45px;
+        padding-top: 0;
+    }
+}
+
+/* Store Section Styles */
+.store-section {
+    background-color: #f3f4ec;
+}
+.store-section h2 {
+    text-align: center;
+    padding: 20px;
+}
+.catalog {
+    display: flex;
+    justify-content: space-around;
+    align-items: space-around;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: 0 auto;
+}
+.product {
+    padding: 50px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.3;
+}
+.catalog img {
+    width: 250px;
+}
+
+/* Team Section Styles */
+.team-section {
+    background-image: url('../images/MatchaPowder.jpg');
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
+.team-section h2 {
+    text-align: center;
+    padding: 50px;
+    display: block;
+    flex-basis: 100%;
+    color: #f3f4ec;
+    text-shadow: 4px 0px 8px rgba(0,0,0,0.72);
+}
+.team-section img {
+    max-width: 10rem;
+    border-radius: 100%;
+}
+.team-section figure {
+    width: 20%;
+    padding: 25px;
+    background-color: #ffd4d4;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 15px auto;
+    min-width: 12rem;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    background-color: #475515;
+    color: #f3f4ec;
+    height: 20rem;
+    line-height: 1.5;
+}
+footer img {
+    width: 5rem;
+    padding-top: 35px;
+}
